@@ -25,3 +25,5 @@ apt uppdate
 
 apt install kubelet kubernetes-cni kubeadm
 ```
+剩下步骤，看这个
+https://sbilly.github.io/post/howto-setup-kubernetes-cluster-on-armbian-linux-based-on-phicomm-n1-arm64-sbc/
