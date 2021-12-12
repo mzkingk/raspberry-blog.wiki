@@ -25,5 +25,19 @@ apt uppdate
 
 apt install kubelet kubernetes-cni kubeadm
 ```
+
+查看需要的镜像，及版本
+```
+kubeadm config images list
+```
+然后逐条拉镜像，这一步骤需要翻墙
+```
+docker pull XXX
+```
+
+初始化环境
+```
+kubeadm init --pod-network-cidr 10.244.0.0/16 --ignore-preflight-errors=SystemVerification
+```
 剩下步骤，看这个
 https://sbilly.github.io/post/howto-setup-kubernetes-cluster-on-armbian-linux-based-on-phicomm-n1-arm64-sbc/
