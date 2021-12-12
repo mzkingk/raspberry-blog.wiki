@@ -23,7 +23,7 @@ apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 8B57C5C2836F4BEB
 ```
 apt uppdate
 
-apt install kubelet kubernetes-cni kubeadm
+apt install kubelet kubernetes-cni kubeadm conntrack
 ```
 
 查看需要的镜像，及版本
@@ -39,5 +39,6 @@ docker pull XXX
 ```
 kubeadm init --ignore-preflight-errors=SystemVerification --ignore-preflight-errors=Swap
 ```
-剩下步骤，看这个
-https://sbilly.github.io/post/howto-setup-kubernetes-cluster-on-armbian-linux-based-on-phicomm-n1-arm64-sbc/
+剩下步骤，看这个  
+https://sbilly.github.io/post/howto-setup-kubernetes-cluster-on-armbian-linux-based-on-phicomm-n1-arm64-sbc/  
+https://guoqing.me/posts/use-n1-install-kubernetes-cluster/  
