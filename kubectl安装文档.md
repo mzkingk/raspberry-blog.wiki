@@ -37,7 +37,7 @@ docker pull XXX
 
 初始化环境
 ```
-kubeadm init --pod-network-cidr 10.244.0.0/16 --ignore-preflight-errors=SystemVerification
+kubeadm init --ignore-preflight-errors=SystemVerification --ignore-preflight-errors=Swap
 ```
 剩下步骤，看这个
 https://sbilly.github.io/post/howto-setup-kubernetes-cluster-on-armbian-linux-based-on-phicomm-n1-arm64-sbc/
